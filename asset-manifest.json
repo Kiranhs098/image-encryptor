@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/image-encryptor/static/css/main.71136bf5.css",
+    "main.js": "/image-encryptor/static/js/main.24ea1fce.js",
+    "index.html": "/image-encryptor/index.html",
+    "main.71136bf5.css.map": "/image-encryptor/static/css/main.71136bf5.css.map",
+    "main.24ea1fce.js.map": "/image-encryptor/static/js/main.24ea1fce.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.71136bf5.css",
+    "static/js/main.24ea1fce.js"
+  ]
+}
